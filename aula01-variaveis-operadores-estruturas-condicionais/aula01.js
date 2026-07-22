@@ -54,10 +54,6 @@ Estruturas Condicionais
         console.log('Váriavel é igual a um.');
     }
 
-    if(variavel==1)
-    {
-        console.log('Váriavel é igual a um.');
-    }
     else
     {
         console.log('Váriavel não é igual a um.');

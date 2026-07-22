@@ -67,23 +67,29 @@ Exercício 2
 
     Crie um programa que seja capaz de percorrer uma lista de números, imprima cada número par encontrado
  */
-    const lista = [];
+    function main(){
+    
+        const lista = [];
 
-    lista.push(7);
-    lista.push(5);
-    lista.push(8);
-    lista.push(8);
-    lista.push(2);
-    lista.push(0);
-    lista.push(1);
+        lista.push(7);
+        lista.push(5);
+        lista.push(8);
+        lista.push(8);
+        lista.push(2);
+        lista.push(0);
+        lista.push(1);
 
-    for (let i = 0; i < lista.length; i++) {
-        
-        if(lista[i]%2===0)
-        {
-            console.log('Posição: '+i+' Número: '+lista[i]);
+        for (let i = 0; i < lista.length; i++) {
+            
+            if(lista[i]%2===0)
+            {
+                console.log('Posição: '+i+' Número: '+lista[i]);
+            }
+            
         }
-        
     }
 
+    main();
+
+    module.exports = { main };
     
