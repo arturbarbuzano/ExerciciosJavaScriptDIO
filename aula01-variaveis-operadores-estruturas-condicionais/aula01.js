@@ -1,12 +1,16 @@
 /*
 Declaração de váriáveis 
 
-    let variavel = 10; // variável que pode mudar seu valor depois
+    let variavel = 10; // let é um tipo de variável que pode mudar seu valor depois, se restringe a qualquer tipo de bloco
 
     variavel = 20;
 
-    const pi = 3.14; // variável que é constante e não pode mudar seu valor depois
+    const pi = 3.14; // const é um tipo de variável que é constante e não pode mudar seu valor depois, se restringe a qualquer tipo de bloco
 
+    var variavel = 5; // var é um tipo de variável que funciona como um let só que a diferença é que
+    // o var se restringe a um bloco de função e ele vaza e ao bloco global que no caso ele aplica o hoisting
+    // que é um comportamento do JavaScript que "move" as declarações de variáveis e funções para o topo do seu escopo antes da execução do código
+    
     let receba = true; // variável booleana que aceita só false ou true
 
 Operadores 
