@@ -13,6 +13,20 @@ Declaração de váriáveis
     
     let receba = true; // variável booleana que aceita só false ou true
 
+Diferença de '',"" e ``
+
+    // Aspas Simples '' e Duplas "" na verdade são totalmente iguais.
+    // Se o seu texto precisa conter aspas simples, você usa aspas 
+    // duplas por fora ("O 'olá' funciona") para evitar erros. Se 
+    // precisa de aspas duplas, usa as simples por fora ('Ela disse 
+    // "olá"') Não aceitam quebras de linha diretas no código e 
+    // não deixam colocar variáveis direto no meio do texto sem 
+    // usar o sinal de mais (+)
+
+    // Template Literals ``Permitem colocar o valor de uma variável ou conta 
+    // matemática direto no texto usando ${} (exemplo: `Olá, ${nome}`).
+    // Permitem escrever textos que ocupam várias linhas no código sem precisar de códigos especiais de quebra de linha.
+
 Operadores 
 
     = é atribuição
