@@ -33,6 +33,13 @@ For
         
     }
 
+    let x = 0;
+
+    while(x < nome.length) {
+        console.log(nome[i]);
+        x++;
+    }
+
     const notas = [];
 
     notas.push(5);
