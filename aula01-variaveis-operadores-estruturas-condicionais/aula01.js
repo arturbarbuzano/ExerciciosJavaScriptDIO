@@ -77,6 +77,17 @@ Estruturas Condicionais
         console.log('Váriavel não é igual a um.');
     }
 
+    switch (variavel) {
+        case variavel == 1:
+            console.log('Váriavel é igual a um.');
+            break;
+        default:
+            console.log('Váriavel não é igual a um.');
+            break;
+    }
+
+    variavel == 1 ? console.log('Váriavel é igual a um.') : console.log('Váriavel não é igual a um.');
+
     let num = 2;
 
     if(num===0)
